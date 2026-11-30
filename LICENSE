@@ -1,0 +1,25 @@
+Freezr License
+
+Copyright (c) 2026 Martin Harutyunyan. All rights reserved.
+
+Freezr is free software in the sense of "free of charge", not open source.
+
+You may:
+
+- download, install and use Freezr for free, for personal and commercial work;
+- share a link to https://github.com/MartinHar/freezr.
+
+You may not, without written permission:
+
+- sell, rent or redistribute Freezr or its installers, alone or as part of another product;
+- modify, decompile, disassemble or reverse engineer Freezr, except where the law allows it;
+- remove or change this notice, or use the Freezr name or icon for another product.
+
+Freezr includes open source components under their own licences, listed in
+THIRD_PARTY_LICENSES.md. Nothing in this licence limits your rights under those licences.
+
+FREEZR IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH FREEZR OR THE USE OR OTHER DEALINGS IN FREEZR.
