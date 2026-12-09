@@ -13,11 +13,37 @@ No account, no upload, no internet needed.
   a magnifier (`Z`), arrow keys to nudge, drag the border to move the area.
 - **Annotate:** arrow, rectangle, ellipse, pen, highlighter, text, numbered steps, blur,
   redaction, pixel ruler and colour picker. Undo and redo.
+- **Copy text** from the screen (new in 1.1): press ⌥⇧T and every word gets a light
+  highlight. Drag over the words you want, like in a document, and copy them. Text side by
+  side (table columns, sidebars) stays apart. Works on a selected area too. Recognition runs on
+  your computer with the system's own engine (macOS Vision, Windows OCR).
+- **Capture one window** (new in 1.1): press ⌥⇧W, point at a window and click.
 - **Copy or save** as PNG or JPG in one keystroke.
 - **Scrolling capture** of long pages and **GIF recording** of an area.
 - **History** of recent captures, also in the menu bar.
 - **Your look:** three toolbar styles and an accent colour (Settings → Appearance).
 - **Private:** no telemetry, no network requests, captures never leave your computer.
+
+## Copy text from the screen
+
+![Freezr reading the text of a checkout page: every word has a light highlight, and the order summary is selected with a Copy button beside it, while the payment form next to it is not](images/text.png)
+
+1. Press **⌥⇧T** (Windows: **Alt+Shift+T**). The screen freezes and Freezr reads the text on it.
+2. Drag from the first word you want to the last one. Shift-click extends the selection,
+   double-click selects a line, ⌘A selects everything.
+3. Press **⌘C** (or Enter, or click **Copy**), then paste anywhere.
+
+Already selected an area? Press ⌥⇧T to pick words inside it only; Esc takes you back. The
+**Copy text** button in the toolbar (⇧⌘C) copies all the text of the area at once, and History
+can copy the text of earlier captures. Redacted or blurred text is never copied.
+
+## Capture one window
+
+![Freezr in window mode: the browser window under the pointer is outlined with its size, 2120 × 1180](images/window.png)
+
+Press **⌥⇧W** (Windows: **Alt+Shift+W**) and move the pointer: the window under it is
+outlined. Click to select exactly that window, then annotate, copy or save as usual. You can
+still drag an area instead. A normal capture (⌘⇧X) never outlines windows.
 
 ## Download
 
@@ -53,11 +79,13 @@ real PC; please report problems.
 | Action            | macOS | Windows      |
 | ----------------- | ----- | ------------ |
 | Capture an area   | ⌘⇧X   | Ctrl+Shift+X |
+| Copy text         | ⌥⇧T   | Alt+Shift+T  |
+| Capture a window  | ⌥⇧W   | Alt+Shift+W  |
 | Scrolling capture | ⌥⇧S   | Alt+Shift+S  |
 | Record a GIF      | ⌥⇧R   | Alt+Shift+R  |
 | Open History      | ⌥⇧H   | Alt+Shift+H  |
 
-While capturing, press `?` to see every shortcut. Change them in Settings → Shortcuts.
+While capturing: ⇧⌘C copies the text of the selection, ⌘C copies the image. Press `?` to see every shortcut. Change them in Settings → Shortcuts.
 
 ## Feedback
 
