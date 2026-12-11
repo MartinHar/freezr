@@ -22,7 +22,19 @@ No account, no upload, no internet needed.
 - **Scrolling capture** of long pages and **GIF recording** of an area.
 - **History** of recent captures, also in the menu bar.
 - **Your look:** three toolbar styles and an accent colour (Settings → Appearance).
-- **Private:** no telemetry, no network requests, captures never leave your computer.
+- **Private:** no account, no telemetry, no network requests. Freezr never uploads your captures.
+
+## Privacy
+
+- **Blur and Redact** remove what is under them from the image you copy or save. Since 1.1.1 a
+  blur keeps only one rough average colour of the area. If you blurred passwords or numbers with
+  an older version, blur them again.
+- **History is stored unencrypted** on your computer for 30 days, so other programs you run may
+  be able to read it. Change how long, clear it, or turn on **Don't keep history** in
+  Settings → History.
+- **Copied images are on the system clipboard**, where clipboard managers can read them. Your
+  system may also share the clipboard with your other devices (Apple's Universal Clipboard,
+  Windows clipboard sync).
 
 ## Copy text from the screen
 

@@ -17,7 +17,8 @@ Only the latest release gets security fixes.
 
 ## Good to know
 
-- Freezr makes no network requests and has no telemetry; captures stay on your computer.
+- Freezr makes no network requests and has no telemetry; it never uploads your captures.
+- History is stored unencrypted on your computer (see Privacy in the README).
 - Release builds are **not signed** with an Apple Developer ID or a Windows code-signing
   certificate. Download Freezr only from the official
   [Releases page](https://github.com/MartinHar/freezr/releases) and check the files against
