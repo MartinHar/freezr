@@ -45,9 +45,10 @@ No account, no upload, no internet needed.
    double-click selects a line, ⌘A selects everything.
 3. Press **⌘C** (or Enter, or click **Copy**), then paste anywhere.
 
-Already selected an area? Press ⌥⇧T to pick words inside it only; Esc takes you back. The
-**Copy text** button in the toolbar (⇧⌘C) copies all the text of the area at once, and History
-can copy the text of earlier captures. Redacted or blurred text is never copied.
+Already selected an area? Click **Select text** in the toolbar (or press ⌥⇧T) to pick words
+inside it only; Esc takes you back. **⇧⌘C** (Windows: **Ctrl+Shift+C**) copies all the text of the
+area at once, and History can copy the text of earlier captures. Redacted or blurred text is never
+copied.
 
 ## Capture one window
 
